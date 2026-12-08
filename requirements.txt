@@ -1,0 +1,5 @@
+pypdf
+starlette
+uvicorn
+python-multipart
+httpx
